@@ -72,7 +72,6 @@ export const musicAudioApps: Project[] = [
     name: 'songloupe',
     description:
       'A tool for studying songs. Designed for precise playback and structural analysis.',
-    status: 'alpha',
     url: 'https://songloupe.com/',
     icon: songloupeIcon,
     iconDark: songloupeDarkIcon,
