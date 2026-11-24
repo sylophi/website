@@ -129,6 +129,11 @@ export const toolApps: Project[] = [
 
 export const tools: Tool[] = [
   {
+    name: 'Colibrii',
+    description: "A service and SDK for apps to link a user's devices, encrypted end to end.",
+    repoUrl: 'https://github.com/sylophi/Colibrii',
+  },
+  {
     name: 'repo-documenter',
     description: "Packages a repo's GitHub PR data into a portable archive.",
     repoUrl: 'https://github.com/sylophi/repo-documenter',
