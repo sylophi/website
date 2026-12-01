@@ -60,15 +60,6 @@ export const webAppTools: Tool[] = [
 
 export const musicAudioApps: Project[] = [
   {
-    name: 'samplary',
-    description:
-      'A fast, simple sample manager. Sorts samples by sound, pitch, key and tempo, ready to drag into your DAW.',
-    repoUrl: 'https://github.com/sylophi/samplary',
-    icon: samplaryIcon,
-    screenshot: samplaryShot,
-    screenshotAlt: 'samplary project preview',
-  },
-  {
     name: 'songloupe',
     description:
       'A tool for studying songs. Designed for precise playback and structural analysis.',
@@ -77,6 +68,15 @@ export const musicAudioApps: Project[] = [
     iconDark: songloupeDarkIcon,
     screenshot: songloupeShot,
     screenshotAlt: 'songloupe project preview',
+  },
+  {
+    name: 'samplary',
+    description:
+      'A fast, simple sample manager. Sorts samples by sound, pitch, key and tempo, ready to drag into your DAW.',
+    repoUrl: 'https://github.com/sylophi/samplary',
+    icon: samplaryIcon,
+    screenshot: samplaryShot,
+    screenshotAlt: 'samplary project preview',
   },
 ];
 
