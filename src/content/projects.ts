@@ -4,6 +4,7 @@ import muShot from '../assets/screenshots/mu.png';
 import previewerShot from '../assets/screenshots/previewer.png';
 import samplaryShot from '../assets/screenshots/samplary.png';
 import songloupeShot from '../assets/screenshots/songloupe.png';
+import tailorShot from '../assets/screenshots/tailor.png';
 import shigotoNoMoriShot from '../assets/screenshots/shigoto-no-mori.png';
 import daramdropIcon from '../assets/icons/daramdrop.svg';
 import muIcon from '../assets/icons/mu.png';
@@ -12,6 +13,7 @@ import samplaryIcon from '../assets/icons/samplary.svg';
 import shigotoNoMoriIcon from '../assets/icons/shigoto-no-mori.svg';
 import songloupeIcon from '../assets/icons/songloupe.svg';
 import songloupeDarkIcon from '../assets/icons/songloupe-dark.svg';
+import tailorIcon from '../assets/icons/tailor.png';
 
 export type ProjectStatus = 'coming-soon' | 'in-development' | 'alpha' | 'beta' | 'stable';
 
@@ -124,6 +126,14 @@ export const toolApps: Project[] = [
     icon: previewerIcon,
     screenshot: previewerShot,
     screenshotAlt: 'PReviewer project preview',
+  },
+  {
+    name: 'Tailor',
+    description: 'A patcher for Electron apps on macOS.',
+    repoUrl: 'https://github.com/sylophi/Tailor',
+    icon: tailorIcon,
+    screenshot: tailorShot,
+    screenshotAlt: 'Tailor project preview',
   },
 ];
 
